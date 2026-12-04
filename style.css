@@ -1,0 +1,31 @@
+body{
+    text-align: center;
+    font-size: 26px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+    margin: 0;
+}
+.page{
+    border: 10px double #2a9d4a;
+    outline: 4px dotted #2a9d4a;
+    outline-offset: 5px;
+    padding: 25px;
+    margin: 20px;
+    background-color: white;
+}
+h1{
+    color: black;
+    font-size: 38px;
+}
+h2{
+    color: black;
+    font-size: 32px;
+    text-decoration: underline;
+}
+h3{
+    color: black;
+    font-size: 28px;
+}
+p{
+    line-height: 1.8;
+}
